@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS SITE (
     site_id INT AUTO_INCREMENT NOT NULL,
     facility_name VARCHAR(200) NOT NULL,
     city VARCHAR(60) NOT NULL,
-    state VARCHAR(60) DEFAULT NULL,
+    state VARCHAR(60) DEFAULT NULL, --char(2)
     country VARCHAR(60) NOT NULL,
     PRIMARY KEY (site_id)
 );

@@ -1,24 +1,24 @@
-"nct_id","brief_title","phase","overall_status","start_date","enrollment_target","sponsor_id"
-"NCT07977385","Investigation of Pharmacokinetics,Safety,and Pharmacodynamics of HSK39297 in Subjects With Severe Hepatic Impairment","Phase III","COMPLETED","2026-04-09","14","1"
-"NCT07977359","Adalimumab Compared With Ustekinumab for Treatment of Psoriasis: A Nationwide Cluster Randomized Study","Phase I","RECRUITING","2026-09-01","1200","2"
-"NCT07977294","Radiomics to Predict Chemosensitivity and Molecular Profiles in Gastric Cancer","Phase I","NOT_YET_RECRUITING","2025-10-02","120","3"
-"NCT07977073","Two-Year Outcomes After Endoscopic Bariatric Therapy: Weight, Nutrition, and Body Composition","Phase I","RECRUITING","2026-08-26","200","4"
-"NCT07977047","Investigating the Impact of Early Versus Delayed Foleys Catheter Removal Post- Cesarean Section on Urinary Tract Infection Rates","Phase III","COMPLETED","2026-04-01","130","5"
-"NCT07977021","Auranofin Plus Olaparib for Advanced Breast Cancer","Phase I","NOT_YET_RECRUITING","2027-01-31","75","6"
-"NCT07976956","Survival After Pancreatic Cancer Surgery With or Without Treatment of Liver Metastases","Phase III","COMPLETED","2026-06-08","19609","7"
-"NCT07976800","My Ultimate Stroke Toolkit","Phase I","RECRUITING","2026-05-02","144","8"
-"NCT07976761","Traditional Chinese Medicine Formula for Alzheimer's Disease: Investigator-Initiated Trial","Phase I","RECRUITING","2026-11-11","24","9"
-"NCT07976748","Association Between Periapical Lesions and Maxillary Sinus Membrane Thickening","Phase III","COMPLETED","2026-01-14","50","10"
-"NCT07976683","AI-Generated Virtual Reality for Pain Management During Extracorporeal Shock Wave Lithotripsy","Phase I","NOT_YET_RECRUITING","2026-12-01","76","11"
-"NCT07976657","Comparative Effects of McGill Big 3 Stabilization and Multi-Angular Isometric Lumbar Exercises in Chronic Non-Specific Low Back Pain.","Phase I","NOT_YET_RECRUITING","2026-12-05","44","12"
-"NCT07976631","Comparative Effects of Gamified Virtual Reality Based Exercises and Sensorimotor Training in Knee Osteoarthritis.","Phase I","NOT_YET_RECRUITING","2026-11-27","40","12"
-"NCT07976618","Comparative Effects of Askling Lengthening Protocol and Knee Over Toes Zero Program Among Footballers With Hamstring Injury.","Phase I","NOT_YET_RECRUITING","2026-12-05","36","12"
-"NCT07976566","Effect of a Low FODMAP Diet in Adolescents With Functional Abdominal Pain Disorders","Phase III","COMPLETED","2026-02-02","31","13"
-"NCT07976553","Effects of Motor Imagery-Induced Mental Fatigue on Lower Limb Performance, Balance, and Cognition","Phase I","ACTIVE_NOT_RECRUITING","2026-02-23","40","14"
-"NCT07976540","Effects of Mulligan Mobilization With and Without Intermittent Compression Decompression in Patients With Knee Osteoarthritis","Phase I","NOT_YET_RECRUITING","2026-11-28","34","12"
-"NCT07976514","A Novel Biologically Targeted Therapy to Preserve Natural Dentition in Children After Dental Trauma: a Multicentre Randomized Controlled Trial (S-REGEN)","Phase I","NOT_YET_RECRUITING","2027-02-01","164","15"
-"NCT07976475","Short (6 mm) Versus Standard (10 mm) Dental Implants for Replacing a Single Missing Posterior Tooth","Phase I","RECRUITING","2021-09-10","49","16"
-"NCT07976358","A Study to Learn About the Safety and Effects of IPN60330 in Adults With Advanced Solid Tumors","Phase I","NOT_YET_RECRUITING","2026-11-26","107","17"
-"NCT07976332","The Effects of Supplementation With Macular Pigments, With and Without Omega-3 Fatty Acids and Probiotics, on Macular Pigment Density, Cutaneous Carotenoids, and Contrast Sensitivity in Healthy Adults","Phase I","NOT_YET_RECRUITING","2026-12-01","105","18"
-"NCT07976319","Early Pregnancy Location by Ultrasound Supported by Artificial Intelligence Assistance","Phase I","NOT_YET_RECRUITING","2026-02-23","400","19"
-"NCT07976293","Pharmacokinetics and Safety Study of GST-HG141 Tablets in Participants With and Without Renal Impairment","Phase I","ACTIVE_NOT_RECRUITING","2026-07-21","24","20"
+nct_id,brief_title,phase,overall_status,start_date,enrollment_target,sponsor_id
+NCT06139861,Better Sleep Study,NA,RECRUITING,2024-03-15,200,1
+NCT06379061,Access MeMed BV Assay Clinical Study Collection Protocol - Infectious Adult and Pediatric Cohorts,,COMPLETED,2024-06-12,650,2
+NCT04224961,Respiratory Muscle Training (RMT) in ALS,NA,COMPLETED,2020-01-14,9,3
+NCT00280761,Biomarkers in Patients With Rectal Cancer Undergoing Chemotherapy and Radiation Therapy,,COMPLETED,2003-12-01,47,4
+NCT05046561,Study to Reinforce Immunity (STRI) Phase 2 Clinical Trial,PHASE2,UNKNOWN,2021-11-04,598,5
+NCT04975542,Efficacy of Osteopathic Manipulation on Breathing Mechanics in a Healthy Population: A Randomized Controlled Study,NA,COMPLETED,2019-09-23,41,6
+NCT06157242,PK & Safety Study of Xeruborbactam Oral Prodrug Combined With Ceftibuten in Participants With Renal Impairment,PHASE1,COMPLETED,2024-11-10,32,7
+NCT04906642,Clinical Assessment of Next Science Solution on Gustilo and Anderson Type II and IIIA or IIIB Tibial Fractures,NA,TERMINATED,2021-05-04,17,8
+NCT05473442,Study of EQU-001 for Uncontrolled Focal Onset Seizures,PHASE2,TERMINATED,2022-12-27,27,9
+NCT07395986,"A Multicenter, Randomized, Double-Masked, Placebo-Controlled Pilot Study to Evaluate the Efficacy and Safety of ZOC2017217 in Subjects With Age-Related Cataract",PHASE2,ACTIVE_NOT_RECRUITING,2026-02-10,8,10
+NCT07048886,Rocklatan Adds Pressure Reduction After MIGS (Minimally Invasive Glaucoma Surgery),PHASE4,NOT_YET_RECRUITING,2025-07-15,68,11
+NCT02361086,A Study to Evaluate Once-Daily Oral VT-464 in Patients With Castration-Resistant Prostate Cancer,PHASE1|PHASE2,COMPLETED,2014-06-01,21,12
+NCT03115086,The REPLACE Registry for Cholbam® (Cholic Acid),,ACTIVE_NOT_RECRUITING,2017-07-10,55,13
+NCT04382586,Covid-19 Infection and Pulmonary Distress Treatment With Zanubrutinib in Hospitalized Participants,PHASE2,COMPLETED,2020-07-06,63,14
+NCT07390786,Behavioral Health Collaborative Care Model in Post-ICU Clinic Family Pilot,NA,RECRUITING,2026-01-30,150,15
+NCT00890786,A Study of Bevacizumab Therapy in Patients With Newly Diagnosed High-Grade Gliomas and Diffuse Intrinsic Pontine Gliomas,EARLY_PHASE1,COMPLETED,2009-05-01,27,16
+NCT01817686,Study of Default Options in Advance Directives,NA,COMPLETED,2013-03-01,62,17
+NCT06521086,Optimizing Recovery in Trauma Patients by Integrating Enhanced Nutrition Delivery,NA,RECRUITING,2026-02-18,60,3
+NCT05331170,Viral Mucosal Reprogramming,PHASE2,RECRUITING,2023-04-27,75,18
+NCT03131570,Safety and Efficacy of Secukinumab in Mild Psoriasis,PHASE2,COMPLETED,2017-05-23,23,19
+NCT02905370,Progressing Home Health Rehabilitation for Older Adults,NA,COMPLETED,2016-09-28,353,20
+NCT05271370,An Extension Protocol for Virologically Suppressed Subjects Who Successfully Completed PRO140_CD03 Study,PHASE2|PHASE3,TERMINATED,2017-08-29,56,21
+NCT05275673,A Study of Sapanisertib in Relapsed/Refractory NFE2L2-Mutated and Wild-Type Squamous Non-Small Cell Lung Cancer,PHASE2,TERMINATED,2022-07-21,7,22

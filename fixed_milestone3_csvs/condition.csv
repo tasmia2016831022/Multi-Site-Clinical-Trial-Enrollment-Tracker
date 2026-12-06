@@ -1,24 +1,50 @@
-"condition_id","condition_name"
-"1","""Advanced Breast Cancer"""
-"2","""Alzheimer's Disease"""
-"3","""Chronic Hepatitis B"""
-"4","""Ectopic Pregnancy"""
-"5","""Functional Abdominal Pain Syndrome"""
-"6","""Gastric Cancer"""
-"7","""Hamstring Injury"""
-"8","""Kidney Calculi"""
-"9","""Knee Osteoarthritis"""
-"10","""Knee Osteoarthritis (Knee OA)"""
-"11","""Macular Pigment Optical Density"""
-"12","""Mental Fatigue"""
-"13","""Metastatic Solid Tumor"""
-"14","""Non Specific Low Back Pain"""
-"15","""Obesity"""
-"16","""Pancreatic Ductal Adenocarcinoma (PDAC)"""
-"17","""Paroxysmal Nocturnal Hemoglobinuria, PNH"""
-"18","""Periapical Lesions"""
-"19","""Psoriasis"""
-"20","""Short Dental Implants"""
-"21","""Stroke"""
-"22","""Trauma (Including Fractures)"""
-"23","""Urinary Tract Infection (Diagnosis)"""
+condition_id,condition_name
+1,ALS
+2,Age Related Cataracts
+3,Allergic Rhinitis
+4,Anxiety
+5,Any Stage 3B or 4 Solid Tumor
+6,Asthma
+7,Bacterial Infections
+8,Behavioral Health Concerns
+9,Bile Acid Synthesis Disorders
+10,COPD
+11,COVID-19
+12,COVID-19 Pulmonary Complications
+13,CRPC
+14,Castration-resistant Prostate Cancer
+15,Cat Allergy
+16,Colorectal Cancer
+17,Congestive Heart Failure
+18,Covid19
+19,"Critical Care, Intensive Care"
+20,Critical Illness
+21,Critical Illness Recovery
+22,Delayed Sleep Phase
+23,Depression - Major Depressive Disorder
+24,Depression in Adolescence
+25,Diffuse Intrinsic Pontine Glioma
+26,Focal Onset Seizures
+27,HIV-1-infection
+28,Healthy
+29,Idiopathic Pulmonary Fibrosis
+30,Infection Viral
+31,"Infection, Bacterial"
+32,Malignancy
+33,NFE2L2 Gene Mutation
+34,NYHA Class IV or NYHA Class III Plus 1 Hospitalization in the Past Year
+35,Newly Diagnosed High-Grade Gliomas
+36,Non-Small Cell Lung Cancer
+37,Older Adults
+38,Other Interstitial Lung Disease Without Curative Therapy
+39,PICS-F
+40,PTSD
+41,Physical Deconditioning
+42,Primary Open Angle Glaucoma
+43,Psoriasis
+44,Respiratory Function Impaired
+45,Severe or Very Severe Airflow Obstruction and/or Receiving or Eligible to Receive Long-term Oxygen Therapy
+46,Squamous Non-Small Cell Neoplasm of Lung
+47,Squamous Non-small-cell Lung Cancer
+48,Surgical Wound Infection
+49,Trauma

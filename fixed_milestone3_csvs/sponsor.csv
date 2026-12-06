@@ -1,21 +1,23 @@
-"sponsor_id","sponsor_name","sponsor_class"
-"1","""Haisco Pharmaceutical Group Co., Ltd.""","INDUSTRY"
-"2","""Gentofte Hospital""","OTHER"
-"3","""Fondazione Policlinico Universitario Agostino Gemelli IRCCS""","OTHER"
-"4","""Chung Shan Medical University""","OTHER"
-"5","""Combined Military Hospital""","OTHER"
-"6","""First Hospital of China Medical University""","OTHER"
-"7","""Medizinische Hochschule Brandenburg Theodor Fontane""","OTHER"
-"8","""University of Utah""","OTHER"
-"9","""Xuanwu Hospital""","OTHER"
-"10","""University of Science and Technology""","OTHER"
-"11","""Alexandria University""","OTHER"
-"12","""University of Management and Technology Lahore""","OTHER"
-"13","""Universidad de Colima""","OTHER"
-"14","""Atlas University""","OTHER"
-"15","""Ume University""","OTHER"
-"16","""Universitat Internacional de Catalunya""","OTHER"
-"17","""Ipsen""","INDUSTRY"
-"18","""Asociacition para Evitar la Ceguera en Mexico""","OTHER"
-"19","""Assistance Publique - Hospitaux de Paris""","OTHER"
-"20","""Fujian Akeylink Biotechnology Co., Ltd.""","INDUSTRY"
+sponsor_id,sponsor_name,sponsor_class
+1,Children's Hospital Los Angeles,OTHER
+2,"Beckman Coulter, Inc.",INDUSTRY
+3,Duke University,OTHER
+4,UNC Lineberger Comprehensive Cancer Center,OTHER
+5,"Eyecheck, Inc.",INDUSTRY
+6,Jayla Bostic,OTHER
+7,"Qpex Biopharma, Inc.",INDUSTRY
+8,Next Science TM,INDUSTRY
+9,Equilibre Biopharmaceuticals B.V.,INDUSTRY
+10,"Ocusun Ophthalmic Pharmaceutical (Guangzhou) Co., Ltd.",INDUSTRY
+11,Center for Sight Las Vegas,OTHER
+12,Innocrin Pharmaceutical,INDUSTRY
+13,"Mirum Pharmaceuticals, Inc.",INDUSTRY
+14,BeiGene,INDUSTRY
+15,Medical University of South Carolina,OTHER
+16,"Children's Hospital Medical Center, Cincinnati",OTHER
+17,Corporal Michael J. Crescenz VA Medical Center,FED
+18,"The University of Texas Medical Branch, Galveston",OTHER
+19,"James G. Krueger, MD, PhD",OTHER
+20,"University of Colorado, Denver",OTHER
+21,"CytoDyn, Inc.",INDUSTRY
+22,Faeth Therapeutics,INDUSTRY
