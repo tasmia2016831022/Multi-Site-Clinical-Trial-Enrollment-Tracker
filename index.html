@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose a role — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-guest">No role selected</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed sample data. The working version with live data is Task D.</div>
+<h1>Choose a role</h1>
+<p class="lede">Pick a role and a demo account to enter the application. In the
+Task D version this selection is held in the session and every page re-checks
+it on the server, so the interface and the permissions can never disagree.</p>
+
+<div class="rolegrid">
+    <form class="rolecard" action="search.html" method="get">
+      <h3><span class="role role-participant">PARTICIPANT</span></h3>
+      <p>Someone looking for a trial and following their own progress.</p>
+      <ul>
+        <li>Search recruiting trials by condition, phase and state</li>
+        <li>See only their own enrollments and visit schedule</li>
+        <li>Cannot see any other participant</li>
+      </ul>
+      <div class="field">
+        <label for="acct-participant">Demo account</label>
+        <select name="account" id="acct-participant">
+          <option>Aisha Mbeki</option>
+          <option>Hugo Volkov</option>
+          <option>Marta Lindgren</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Continue as PARTICIPANT</button>
+    </form>
+    <form class="rolecard" action="enrollments.html" method="get">
+      <h3><span class="role role-coordinator">COORDINATOR</span></h3>
+      <p>Site staff who run screening and enrollment at one facility.</p>
+      <ul>
+        <li>Everything at their own site, and nothing at any other</li>
+        <li>Add, edit and withdraw enrollments</li>
+        <li>Schedule, record and cancel visits</li>
+      </ul>
+      <div class="field">
+        <label for="acct-coordinator">Demo account</label>
+        <select name="account" id="acct-coordinator">
+          <option>Ines Petrova — Montreal Clinical Research Centre</option>
+          <option>Chiara Castellanos — Columbus Neurosciences Center</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Continue as COORDINATOR</button>
+    </form>
+    <form class="rolecard" action="report.html" method="get">
+      <h3><span class="role role-pi">PI</span></h3>
+      <p>The investigator leading a trial across all of its sites.</p>
+      <ul>
+        <li>Cross-site enrollment report with progress against target</li>
+        <li>Read access to every site, not just one</li>
+        <li>May update enrollment status but not delete records</li>
+      </ul>
+      <div class="field">
+        <label for="acct-pi">Demo account</label>
+        <select name="account" id="acct-pi">
+          <option>Priya Pappas — Hartford Metabolic Institute</option>
+          <option>Hana Haddad — Columbus Neurosciences Center</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Continue as PI</button>
+    </form>
+    <form class="rolecard" action="browse.html" method="get">
+      <h3><span class="role role-admin">ADMIN</span></h3>
+      <p>System administrator maintaining the reference data.</p>
+      <ul>
+        <li>Browse the contents of all ten relations</li>
+        <li>Full insert, update and delete</li>
+        <li>Use this role to inspect every table</li>
+      </ul>
+      <div class="field">
+        <label for="acct-admin">Demo account</label>
+        <select name="account" id="acct-admin">
+          <option>Amara Lindqvist</option>
+          <option>Luis Herrera</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Continue as ADMIN</button>
+    </form>
+</div>
+
+<div class="panel">
+  <h2>What the application is for</h2>
+  <p class="lede">A clinical trial runs at many hospitals at once, and each
+  site keeps its own record of who has been screened, who has consented, who
+  has completed which visit and who has withdrawn. This application keeps that
+  in one place: trial and site reference data imported from the
+  ClinicalTrials.gov registry, with enrollment and visit tracking on top, and
+  access scoped so that a coordinator sees their own site while an investigator
+  sees all of them.</p>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Project Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker &middot; all data is synthetic</span>
+  </div>
+</footer>
+</body>
+</html>

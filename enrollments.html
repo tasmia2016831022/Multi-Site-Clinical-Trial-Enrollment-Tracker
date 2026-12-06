@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrollments — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-coordinator">COORDINATOR</span>
+      <span class="name">Ines Petrova</span>
+      <span class="site">Montreal Clinical Research Centre</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="enrollments.html" class="on">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed sample data. The working version with live data is Task D.</div>
+<h1>Enrollments</h1>
+<p class="lede">Scoped to <strong>Montreal Clinical Research Centre</strong>.
+In Task D every query on this page carries the signed-in coordinator's site in
+its WHERE clause, so records from other sites are not reachable even by editing
+the address bar.</p>
+
+<div class="panel">
+  <form class="filters" action="enrollments.html" method="get">
+    <div class="field">
+      <label for="fstatus">Status</label>
+      <select name="status" id="fstatus">
+        <option value="">Any status</option>
+        <option>Screening</option><option>Enrolled</option>
+        <option>Completed</option><option>Withdrawn</option>
+      </select>
+    </div>
+    <div class="field wide">
+      <label for="fname">Participant name contains</label>
+      <input type="text" name="name" id="fname">
+    </div>
+    <button class="btn" type="submit">Filter</button>
+    <a class="btn ghost" href="enrollments.html">Clear</a>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>Add an enrollment</h2>
+  <form class="filters" action="enrollments.html" method="post">
+    <div class="field wide">
+      <label for="participant">Participant</label>
+      <select name="participant" id="participant" required>
+        <option>Aisha Mbeki (b. 1977-06-12)</option>
+        <option>Hugo Volkov (b. 1991-02-03)</option>
+        <option>Marta Lindgren (b. 1968-11-25)</option>
+      </select>
+    </div>
+    <div class="field wide">
+      <label for="trial">Trial open at your site</label>
+      <select name="trial" id="trial" required>
+        <option>Biologic Step-Down Therapy in Severe Eosinophilic Asthma</option>
+        <option>Digital Cognitive Behavioural Therapy for Major Depression</option>
+        <option>Semaglutide Versus Standard Care in Adults With Type 2 Diabetes</option>
+      </select>
+      <div class="hint">Only trials that actually run at this site are listed,
+        so an enrollment can never point at a site that does not host it.</div>
+    </div>
+    <button class="btn" type="submit">Create at Screening</button>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>Edit enrollment #14</h2>
+  <p class="lede">Hugo Volkov &middot; Digital Cognitive Behavioural Therapy for
+  Major Depression</p>
+  <form class="filters" action="enrollments.html" method="post">
+    <div class="field">
+      <label for="estatus">Status</label>
+      <select name="status" id="estatus">
+        <option selected>Screening</option><option>Enrolled</option>
+        <option>Completed</option><option>Withdrawn</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="edate">Enrolled date</label>
+      <input type="date" name="enrolled_date" id="edate">
+      <div class="hint">Cleared automatically if the status is Screening.</div>
+    </div>
+    <div class="field wide">
+      <label for="ereason">Withdrawal reason</label>
+      <input type="text" name="reason" id="ereason"
+             placeholder="required only when withdrawing">
+    </div>
+    <button class="btn" type="submit">Save</button>
+    <a class="btn ghost" href="enrollments.html">Cancel</a>
+  </form>
+</div>
+
+<p class="count"><strong>4</strong> enrollments.</p>
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th class="num">#</th><th>Participant</th><th>Trial</th>
+      <th>Status</th><th>Enrolled</th><th class="num">Visits</th><th>Actions</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="num">60</td><td>Noah Laurent</td>
+          <td>Semaglutide Versus Standard Care<div class="hint">NCT04800000</div></td>
+          <td><span class="chip withdrawn">Withdrawn</span>
+              <div class="hint">Ineligible on screening labs</div></td>
+          <td>2026-06-06</td><td class="num">1</td>
+          <td><div class="actions"><a class="btn ghost small" href="enrollments.html">Edit</a></div></td></tr>
+      <tr><td class="num">49</td><td>Victor Amin</td>
+          <td>Digital CBT for Major Depression<div class="hint">NCT04802055</div></td>
+          <td><span class="chip enrolled">Enrolled</span></td>
+          <td>2026-07-10</td><td class="num">2</td>
+          <td><div class="actions"><a class="btn ghost small" href="enrollments.html">Edit</a></div></td></tr>
+      <tr><td class="num">23</td><td>Marta Lindgren</td>
+          <td>Semaglutide Versus Standard Care<div class="hint">NCT04800000</div></td>
+          <td><span class="chip completed">Completed</span></td>
+          <td>2025-02-19</td><td class="num">4</td>
+          <td><div class="actions"><a class="btn ghost small" href="enrollments.html">Edit</a></div></td></tr>
+      <tr><td class="num">14</td><td>Hugo Volkov</td>
+          <td>Digital CBT for Major Depression<div class="hint">NCT04802055</div></td>
+          <td><span class="chip screening">Screening</span></td>
+          <td><span class="null">—</span></td><td class="num">1</td>
+          <td><div class="actions">
+            <a class="btn ghost small" href="enrollments.html">Edit</a>
+            <button class="btn danger small" type="button">Delete</button>
+          </div></td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="hint">Only a row still at <strong>Screening</strong> offers Delete.
+Anything further along is clinical history and must be withdrawn instead, so
+the record and its reason are kept.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Project Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker &middot; all data is synthetic</span>
+  </div>
+</footer>
+</body>
+</html>

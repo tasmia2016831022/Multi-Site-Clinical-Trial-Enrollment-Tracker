@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visits — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-coordinator">COORDINATOR</span>
+      <span class="name">Ines Petrova</span>
+      <span class="site">Montreal Clinical Research Centre</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="enrollments.html">Enrollments</a>
+      <a href="visits.html" class="on">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed sample data. The working version with live data is Task D.</div>
+<h1>Visits</h1>
+<p class="lede">Protocol visits for active enrollments at Montreal Clinical
+Research Centre. A visit with an attendance result recorded is part of the
+trial record and can no longer be deleted; only a future visit can be
+cancelled.</p>
+
+<div class="panel">
+  <h2>Schedule a visit</h2>
+  <form class="filters" action="visits.html" method="post">
+    <div class="field wide">
+      <label for="enr">Enrollment</label>
+      <select name="enrollment" id="enr" required>
+        <option>#49 — Victor Amin — Digital CBT for Major Depression</option>
+        <option>#14 — Hugo Volkov — Digital CBT for Major Depression</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="vdate">Date</label>
+      <input type="date" name="scheduled_date" id="vdate" required>
+    </div>
+    <div class="field wide">
+      <label for="vnotes">Notes (optional)</label>
+      <input type="text" name="notes" id="vnotes" placeholder="e.g. baseline bloods">
+    </div>
+    <button class="btn" type="submit">Schedule</button>
+  </form>
+  <div class="hint">One enrollment may have only one visit per day; the database
+    enforces that with a UNIQUE constraint.</div>
+</div>
+
+<div class="panel">
+  <h2>Record visit #187</h2>
+  <form class="filters" action="visits.html" method="post">
+    <div class="field">
+      <label>Attendance</label>
+      <div class="radios">
+        <label><input type="radio" name="attended" value="" checked> Not yet</label>
+        <label><input type="radio" name="attended" value="1"> Attended</label>
+        <label><input type="radio" name="attended" value="0"> Missed</label>
+      </div>
+    </div>
+    <div class="field wide">
+      <label for="rnotes">Notes</label>
+      <input type="text" name="notes" id="rnotes">
+    </div>
+    <button class="btn" type="submit">Save</button>
+    <a class="btn ghost" href="visits.html">Cancel</a>
+  </form>
+</div>
+
+<div class="panel">
+  <form class="filters" action="visits.html" method="get">
+    <div class="field"><label for="from">From</label>
+      <input type="date" name="from" id="from"></div>
+    <div class="field"><label for="to">To</label>
+      <input type="date" name="to" id="to"></div>
+    <button class="btn" type="submit">Filter by date</button>
+    <a class="btn ghost" href="visits.html">Clear</a>
+  </form>
+</div>
+
+<p class="count"><strong>4</strong> visits.</p>
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th class="num">#</th><th>Date</th><th>Participant</th><th>Trial</th>
+      <th>Attended</th><th>Notes</th><th>Actions</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="num">187</td><td>2026-12-19</td><td>Victor Amin</td>
+          <td>Digital CBT for Major Depression</td>
+          <td><span class="null">scheduled</span></td><td><span class="null">—</span></td>
+          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a>
+              <button class="btn danger small" type="button">Cancel</button></div></td></tr>
+      <tr><td class="num">164</td><td>2026-11-21</td><td>Victor Amin</td>
+          <td>Digital CBT for Major Depression</td>
+          <td>Yes</td><td>Questionnaire completed</td>
+          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
+      <tr><td class="num">158</td><td>2026-10-24</td><td>Hugo Volkov</td>
+          <td>Digital CBT for Major Depression</td>
+          <td>No</td><td>Rescheduled at participant request</td>
+          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
+      <tr><td class="num">151</td><td>2026-09-26</td><td>Victor Amin</td>
+          <td>Digital CBT for Major Depression</td>
+          <td>Yes</td><td>Bloods drawn and sent</td>
+          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
+    </tbody>
+  </table>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Project Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker &middot; all data is synthetic</span>
+  </div>
+</footer>
+</body>
+</html>
