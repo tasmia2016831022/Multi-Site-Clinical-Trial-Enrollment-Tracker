@@ -1,0 +1,116 @@
+site_id,facility_name,city,state,country
+1,Children's Hospital Los Angeles,Los Angeles,CA,United States
+2,Indiana University School of Medicine,Indianapolis,IN,United States
+3,Johns Hopkins University,Baltimore,MD,United States
+4,Massachusetts General Brigham,Boston,MA,United States
+5,Wayne State University,Detroit,MI,United States
+6,Duke University Medical Center,Durham,NC,United States
+7,Lineberger Comprehensive Cancer Center at University of North Carolina - Chapel Hill,Chapel Hill,NC,United States
+8,Luna Research,Coral Gables,FL,United States
+9,Prohealth Research Center,Doral,FL,United States
+10,Solution Clinical Research,Doral,FL,United States
+11,South Florida Research,Medley,FL,United States
+12,G+C Research Group,Miami,FL,United States
+13,Dynamic Medical Research,Miami,FL,United States
+14,Vista Health,Miami,FL,United States
+15,Davila Medical Research,Miami,FL,United States
+16,A&A Research Group,Miami,FL,United States
+17,The Miami Research Group,Miami,FL,United States
+18,Affinity Clinical Research,Tampa,FL,United States
+19,Beat COVID,Oak Forest,IL,United States
+20,Dorisca Research Consulting,Houston,TX,United States
+21,Touro College of Osteopathic Medicine,New York,NY,United States
+22,University of Miami Clinical Pharmacology,Miami,FL,United States
+23,Orlando Clinical Research Center,Orlando,FL,United States
+24,University of Alabama at Birmingham,Birmingham,AL,United States
+25,Piedmont Healthcare,Columbus,GA,United States
+26,"Consultants in Epilepsy and Neurology, PLLC",Boise,ID,United States
+27,Mid-Atlantic Epilepsy and Sleep Center,Bethesda,MD,United States
+28,Institute of Neurology and Neurosurgery at Saint Barnabas,Livingston,NJ,United States
+29,NYU Langone Health,New York,NY,United States
+30,"Sooner Clinical Research, Inc.",Oklahoma City,OK,United States
+31,Comprehensive Epilepsy Center at Thomas Jefferson University,Philadelphia,PA,United States
+32,Northwest Houston Neurology,Cypress,TX,United States
+33,University of Virginia,Charlottesville,VA,United States
+34,Cornea and Cataract Consultants of Arizona,Scottsdale,AZ,United States
+35,Catalina Eye,Tucson,AZ,United States
+36,Global Research Management,Glendale,CA,United States
+37,Inland Eye Specialists,Hemet,CA,United States
+38,United Medical Research Institute,Inglewood,CA,United States
+39,"North Bay Eye Associates, Inc.",Petaluma,CA,United States
+40,East West Eye Institute - Torrance,Torrance,CA,United States
+41,ICON Eye Care,Grand Junction,CO,United States
+42,Advanced Vision Research Institute,Longmont,CO,United States
+43,Rand Eye Institute,Deerfield Beach,FL,United States
+44,Levenson Eye Associates,Jacksonville,FL,United States
+45,"Clayton Eye Clinical Research, LLC",Morrow,GA,United States
+46,Springfield Clinic,Springfield,IL,United States
+47,Oculus Research - Cary,Cary,NC,United States
+48,Bergstrom Eye Research,Fargo,ND,United States
+49,Cincinnati Eye Institute - Blue Ash,Blue Ash,OH,United States
+50,Verum Research,Eugene,OR,United States
+51,Erie Retina Research,Erie,PA,United States
+52,Valley Retina Institute P.A.,Laredo,TX,United States
+53,Valley Retina Institute P.A.,McAllen,TX,United States
+54,"R and R Eye Research, LLC",San Antonio,TX,United States
+55,Center for Sight,Las Vegas,NV,United States
+56,H. Lee Moffitt Cancer Center and Research Institute,Tampa,FL,United States
+57,Urology Cancer Center,Omaha,NE,United States
+58,Carolina Urologic Research Center,Myrtle Beach,SC,United States
+59,Virginia Oncology Associates,Norfolk,VA,United States
+60,University of Alabama Birmingham,Birmingham,AL,United States
+61,Stanford School of Medicine,Palo Alto,CA,United States
+62,UC San Francisco,San Francisco,CA,United States
+63,Kidz Pediatric Multispecialty Group,Hollywood,FL,United States
+64,Nemours duPont Pediatrics Specialty Clinic,Jacksonville,FL,United States
+65,Nicklaus Children's Hospital,Miami,FL,United States
+66,Children's Healthcare of Atlanta,Atlanta,GA,United States
+67,Children's Center For Digestive Health,Atlanta,GA,United States
+68,The Community Health Clinic,Topeka,IN,United States
+69,Ochsner Hospital for Children,New Orleans,LA,United States
+70,University of Minnesota,Minneapolis,MN,United States
+71,Mayo Clinic,Rochester,MN,United States
+72,Office of Dr. Esperanza Font-Montgomery MD,Columbia,MO,United States
+73,Washington University at St Louis,St Louis,MO,United States
+74,NYU Langone - NYU Grossman School of Medicine,New York,NY,United States
+75,Icahn School Of Medicine at Mount Sinai,New York,NY,United States
+76,Montefiore Medical Center,New York,NY,United States
+77,"Golisano Children's Hospital, URMC",Rochester,NY,United States
+78,UNC Chapel Hill,Chapel Hill,NC,United States
+79,Cincinnati Children's Hospital Medical Center,Cincinnati,OH,United States
+80,University of Oklahoma,Oklahoma City,OK,United States
+81,The Children's Hospital of Philadelphia,Philadelphia,PA,United States
+82,Monroe-Carell Jr. Children's Hospital at Vanderbilt,Nashville,TN,United States
+83,Primary Children's Hospital,Salt Lake City,UT,United States
+84,St Jude Medical Center,Fullerton,CA,United States
+85,Medstar Heath Research Institute Medstar Washington Hospital Center,Washington D.C.,DC,United States
+86,John D Archbold Memorial Hospital,Thomasville,GA,United States
+87,Loyola University Medical Center,Maywood,IL,United States
+88,Massachusetts General Hospital,Boston,MA,United States
+89,"The Brigham and Womens Hospital, Inc",Boston,MA,United States
+90,Rutgers University Hospital,Newark,NJ,United States
+91,Therapeutics Concepts,Houston,TX,United States
+92,Joe Arrington Cancer Research and Treatment Center,Lubbock,TX,United States
+93,Medical College of Wisconsin,Milwaukee,WI,United States
+94,Medical University of South Carolina,Charleston,SC,United States
+95,Ann & Robert H. Lurie Children's Hospital of Chicago,Chicago,IL,United States
+96,Philadelphia Veterans Affairs Medical Center,Philadelphia,PA,United States
+97,Duke University Hospital,Durham,NC,United States
+98,University of Texas Medical Branch,Galveston,TX,United States
+99,The Rockefeller Univesity,New York,NY,United States
+100,"University of Colorado Denver, Anschutz Medical Campus",Aurora,CO,United States
+101,Quest Clinical Research,San Francisco,CA,United States
+102,UC Davis Comprehensive Cancer Center,Davis,CA,United States
+103,Providence Medical Group Santa Rosa - Cancer Center,Santa Rosa,CA,United States
+104,Florida Cancer Specialists,Fort Myers,FL,United States
+105,Ocala Oncology Center,Ocala,FL,United States
+106,Florida Cancer Specialists,Tallahassee,FL,United States
+107,"Norton Cancer Institute, Downtown",Louisville,KY,United States
+108,Karmanos Cancer Institute,Detroit,MI,United States
+109,Washington University - Patient Care Coordinator Center,St Louis,MO,United States
+110,Memorial Sloan Kettering Cancer Center - Thoracic,New York,NY,United States
+111,Zangmeister Cancer Center,Columbus,OH,United States
+112,Providence Cancer Institute Franz Clinic,Portland,OR,United States
+113,UPMC Cancer Pavilion,Pittsburgh,PA,United States
+114,Tennessee Oncology,Nashville,TN,United States
+115,"Virginia Cancer Specialist, PC",Fairfax,VA,United States

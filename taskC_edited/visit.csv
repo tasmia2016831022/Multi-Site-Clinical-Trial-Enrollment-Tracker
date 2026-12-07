@@ -1,0 +1,203 @@
+visit_id,enrollment_id,scheduled_date,attended,notes
+1,1,2026-07-04,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+2,1,2026-11-06,1,Patient recounted missing one of treatments between previous and current visit
+3,1,2026-05-12,1,Patient recounted missing one of treatments between previous and current visit
+4,2,2026-07-22,1,Patient recounted missing one of treatments between previous and current visit
+5,3,2026-10-02,1,Patient due for visit again in 2 weeks
+6,3,2026-05-02,1,Patient says that they likely will be unable to make it to next visit
+7,3,2026-11-27,1,Patient tolerated treatment well and will follow up in next visit
+8,4,2026-03-23,1,Patient followed treatment plan
+9,4,2026-01-19,1,Patient followed treatment plan
+10,5,2026-11-14,1,Patient recounted missing one of treatments between previous and current visit
+11,5,2026-03-22,1,Patient tolerated treatment well and will follow up in next visit
+12,5,2026-08-25,1,Patient followed treatment plan
+13,5,2026-08-27,1,Patient due for visit again in 2 weeks
+14,6,2026-11-18,1,Patient says that they likely will be unable to make it to next visit
+15,6,2026-04-15,1,Patient says that they likely will be unable to make it to next visit
+16,7,2026-01-20,1,Patient due for visit again in 2 weeks
+17,8,2026-06-28,1,Patient due for visit again in 2 weeks
+18,8,2026-11-08,1,Patient recounted missing one of treatments between previous and current visit
+19,9,2026-09-01,1,Patient recounted missing one of treatments between previous and current visit
+20,9,2026-01-08,1,Patient due for visit again in 2 weeks
+21,10,2026-10-14,1,Patient due for visit again in 2 weeks
+22,10,2026-05-07,0,Patient due for visit again in 2 weeks
+23,11,2026-02-04,1,Patient says that they likely will be unable to make it to next visit
+24,11,2026-02-16,1,Patient recounted missing one of treatments between previous and current visit
+25,11,2026-11-18,0,Patient followed treatment plan
+26,11,2026-08-09,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+27,12,2026-08-14,1,Patient tolerated treatment well and will follow up in next visit
+28,12,2026-04-15,0,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+29,12,2026-02-13,0,Patient recounted missing one of treatments between previous and current visit
+30,13,2026-11-18,1,Patient followed treatment plan
+31,14,2026-07-24,1,Patient tolerated treatment well and will follow up in next visit
+32,15,2026-07-11,1,Patient followed treatment plan
+33,15,2026-04-23,1,Patient tolerated treatment well and will follow up in next visit
+34,16,2026-11-30,1,Patient recounted missing one of treatments between previous and current visit
+35,16,2026-10-28,1,Patient followed treatment plan
+36,17,2026-01-04,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+37,17,2026-08-23,1,Patient tolerated treatment well and will follow up in next visit
+38,17,2026-09-24,0,Patient recounted missing one of treatments between previous and current visit
+39,18,2026-05-11,0,Patient due for visit again in 2 weeks
+40,19,2026-10-27,1,Patient tolerated treatment well and will follow up in next visit
+41,19,2026-04-30,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+42,19,2026-10-08,1,Patient due for visit again in 2 weeks
+43,19,2026-09-15,1,Patient followed treatment plan
+44,20,2026-01-25,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+45,20,2026-01-07,1,Patient recounted missing one of treatments between previous and current visit
+46,21,2026-04-26,1,Patient due for visit again in 2 weeks
+47,22,2026-01-26,1,Patient followed treatment plan
+48,22,2026-07-21,1,Patient recounted missing one of treatments between previous and current visit
+49,23,2026-01-11,0,Patient followed treatment plan
+50,23,2026-07-25,1,Patient tolerated treatment well and will follow up in next visit
+51,23,2026-01-19,1,Patient tolerated treatment well and will follow up in next visit
+52,23,2026-11-27,1,Patient tolerated treatment well and will follow up in next visit
+53,24,2026-04-06,1,Patient followed treatment plan
+54,24,2026-01-17,1,Patient due for visit again in 2 weeks
+55,24,2026-10-12,1,Patient says that they likely will be unable to make it to next visit
+56,25,2026-01-02,1,Patient recounted missing one of treatments between previous and current visit
+57,26,2026-07-31,1,Patient followed treatment plan
+58,26,2026-02-02,1,Patient tolerated treatment well and will follow up in next visit
+59,26,2026-08-05,1,Patient tolerated treatment well and will follow up in next visit
+60,27,2026-04-15,1,Patient due for visit again in 2 weeks
+61,27,2026-06-15,0,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+62,27,2026-01-31,1,Patient recounted missing one of treatments between previous and current visit
+63,27,2026-03-04,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+64,28,2026-06-01,1,Patient tolerated treatment well and will follow up in next visit
+65,28,2026-06-07,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+66,28,2026-07-11,1,Patient recounted missing one of treatments between previous and current visit
+67,29,2026-08-15,1,Patient due for visit again in 2 weeks
+68,30,2026-03-19,1,Patient says that they likely will be unable to make it to next visit
+69,30,2026-10-05,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+70,30,2026-08-21,1,Patient says that they likely will be unable to make it to next visit
+71,30,2026-10-26,1,Patient says that they likely will be unable to make it to next visit
+72,31,2026-05-14,0,Patient due for visit again in 2 weeks
+73,31,2026-06-20,1,Patient due for visit again in 2 weeks
+74,31,2026-08-18,1,Patient says that they likely will be unable to make it to next visit
+75,32,2026-11-18,1,Patient due for visit again in 2 weeks
+76,32,2026-12-02,1,Patient tolerated treatment well and will follow up in next visit
+77,33,2026-02-12,1,Patient tolerated treatment well and will follow up in next visit
+78,33,2026-12-02,1,Patient due for visit again in 2 weeks
+79,34,2026-02-20,1,Patient followed treatment plan
+80,34,2026-04-19,0,Patient recounted missing one of treatments between previous and current visit
+81,35,2026-05-12,1,Patient due for visit again in 2 weeks
+82,36,2026-06-26,1,Patient recounted missing one of treatments between previous and current visit
+83,36,2026-07-31,1,Patient followed treatment plan
+84,36,2026-02-08,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+85,37,2026-07-19,0,Patient says that they likely will be unable to make it to next visit
+86,37,2026-11-10,1,Patient due for visit again in 2 weeks
+87,38,2026-10-22,1,Patient recounted missing one of treatments between previous and current visit
+88,39,2026-05-10,1,Patient recounted missing one of treatments between previous and current visit
+89,39,2026-07-26,1,Patient says that they likely will be unable to make it to next visit
+90,39,2026-04-04,1,Patient tolerated treatment well and will follow up in next visit
+91,39,2026-09-06,0,Patient says that they likely will be unable to make it to next visit
+92,40,2026-05-15,1,Patient due for visit again in 2 weeks
+93,40,2026-03-22,0,Patient followed treatment plan
+94,40,2026-11-09,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+95,40,2026-04-25,1,Patient due for visit again in 2 weeks
+96,41,2026-10-13,0,Patient recounted missing one of treatments between previous and current visit
+97,41,2026-02-03,1,Patient followed treatment plan
+98,41,2026-04-12,0,Patient tolerated treatment well and will follow up in next visit
+99,42,2026-04-02,1,Patient recounted missing one of treatments between previous and current visit
+100,42,2026-08-07,1,Patient says that they likely will be unable to make it to next visit
+101,42,2026-03-13,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+102,42,2026-06-14,1,Patient followed treatment plan
+103,43,2026-06-24,1,Patient due for visit again in 2 weeks
+104,43,2026-04-16,1,Patient due for visit again in 2 weeks
+105,43,2026-02-15,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+106,44,2026-03-07,1,Patient tolerated treatment well and will follow up in next visit
+107,45,2026-01-12,1,Patient tolerated treatment well and will follow up in next visit
+108,46,2026-03-09,1,Patient followed treatment plan
+109,46,2026-06-21,0,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+110,46,2026-08-19,1,Patient due for visit again in 2 weeks
+111,47,2026-07-21,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+112,47,2026-07-18,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+113,47,2026-02-25,1,Patient recounted missing one of treatments between previous and current visit
+114,48,2026-01-10,1,Patient recounted missing one of treatments between previous and current visit
+115,49,2026-09-22,1,Patient says that they likely will be unable to make it to next visit
+116,49,2026-08-08,0,Patient tolerated treatment well and will follow up in next visit
+117,50,2026-08-09,1,Patient recounted missing one of treatments between previous and current visit
+118,50,2026-10-21,0,Patient due for visit again in 2 weeks
+119,51,2026-11-06,0,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+120,52,2026-09-29,1,Patient says that they likely will be unable to make it to next visit
+121,52,2026-07-26,1,Patient recounted missing one of treatments between previous and current visit
+122,53,2026-10-31,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+123,53,2026-03-27,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+124,53,2026-08-18,1,Patient recounted missing one of treatments between previous and current visit
+125,54,2026-02-04,1,Patient says that they likely will be unable to make it to next visit
+126,54,2026-11-24,1,Patient followed treatment plan
+127,54,2026-08-08,1,Patient says that they likely will be unable to make it to next visit
+128,54,2026-04-12,1,Patient recounted missing one of treatments between previous and current visit
+129,55,2026-04-25,1,Patient due for visit again in 2 weeks
+130,55,2026-04-21,1,Patient followed treatment plan
+131,55,2026-08-11,0,Patient recounted missing one of treatments between previous and current visit
+132,55,2026-03-05,1,Patient recounted missing one of treatments between previous and current visit
+133,56,2026-10-01,1,Patient due for visit again in 2 weeks
+134,56,2026-08-12,0,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+135,57,2026-01-09,1,Patient followed treatment plan
+136,57,2026-03-29,1,Patient recounted missing one of treatments between previous and current visit
+137,58,2026-09-07,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+138,58,2026-12-04,1,Patient followed treatment plan
+139,58,2026-09-04,1,Patient recounted missing one of treatments between previous and current visit
+140,58,2026-07-01,1,Patient followed treatment plan
+141,59,2026-04-12,1,Patient says that they likely will be unable to make it to next visit
+142,59,2026-10-25,1,Patient followed treatment plan
+143,59,2026-02-03,1,Patient recounted missing one of treatments between previous and current visit
+144,60,2026-10-02,0,Patient followed treatment plan
+145,60,2026-11-18,1,Patient tolerated treatment well and will follow up in next visit
+146,60,2026-01-31,1,Patient followed treatment plan
+147,61,2026-10-23,1,Patient followed treatment plan
+148,61,2026-05-07,1,Patient recounted missing one of treatments between previous and current visit
+149,62,2026-10-16,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+150,62,2026-10-21,1,Patient due for visit again in 2 weeks
+151,62,2026-11-17,1,Patient says that they likely will be unable to make it to next visit
+152,63,2026-06-19,0,Patient tolerated treatment well and will follow up in next visit
+153,63,2026-06-29,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+154,63,2026-10-23,1,Patient due for visit again in 2 weeks
+155,63,2026-12-03,1,Patient tolerated treatment well and will follow up in next visit
+156,64,2026-10-30,1,Patient says that they likely will be unable to make it to next visit
+157,64,2026-04-18,0,Patient tolerated treatment well and will follow up in next visit
+158,64,2026-09-22,1,Patient tolerated treatment well and will follow up in next visit
+159,64,2026-08-02,1,Patient recounted missing one of treatments between previous and current visit
+160,65,2026-01-20,1,Patient followed treatment plan
+161,65,2026-03-12,0,Patient recounted missing one of treatments between previous and current visit
+162,65,2026-07-15,1,Patient tolerated treatment well and will follow up in next visit
+163,66,2026-02-13,1,Patient due for visit again in 2 weeks
+164,66,2026-05-26,1,Patient followed treatment plan
+165,66,2026-05-10,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+166,66,2026-03-09,1,Patient says that they likely will be unable to make it to next visit
+167,67,2026-09-14,1,Patient recounted missing one of treatments between previous and current visit
+168,68,2026-08-18,0,Patient due for visit again in 2 weeks
+169,68,2026-03-26,0,Patient followed treatment plan
+170,69,2026-02-13,1,Patient recounted missing one of treatments between previous and current visit
+171,69,2026-07-19,1,Patient says that they likely will be unable to make it to next visit
+172,69,2026-10-07,1,Patient due for visit again in 2 weeks
+173,70,2026-09-04,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+174,70,2026-04-25,0,Patient says that they likely will be unable to make it to next visit
+175,70,2026-04-27,1,Patient tolerated treatment well and will follow up in next visit
+176,71,2026-02-25,1,Patient tolerated treatment well and will follow up in next visit
+177,71,2026-03-19,0,Patient due for visit again in 2 weeks
+178,71,2026-03-13,1,Patient tolerated treatment well and will follow up in next visit
+179,72,2026-05-05,0,Patient due for visit again in 2 weeks
+180,72,2026-05-08,0,Patient due for visit again in 2 weeks
+181,73,2026-07-31,1,Patient says that they likely will be unable to make it to next visit
+182,73,2026-08-13,0,Patient due for visit again in 2 weeks
+183,73,2026-01-17,1,Patient due for visit again in 2 weeks
+184,74,2026-05-09,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+185,74,2026-06-10,1,Patient recounted missing one of treatments between previous and current visit
+186,74,2026-08-24,0,Patient tolerated treatment well and will follow up in next visit
+187,74,2026-04-13,0,Patient due for visit again in 2 weeks
+188,75,2026-06-26,1,Patient followed treatment plan
+189,76,2026-10-09,1,Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress
+190,76,2026-09-01,1,Patient says that they likely will be unable to make it to next visit
+191,77,2026-09-24,1,Patient due for visit again in 2 weeks
+192,77,2026-07-26,0,Patient tolerated treatment well and will follow up in next visit
+193,77,2026-10-09,1,Patient recounted missing one of treatments between previous and current visit
+194,78,2026-05-19,1,Patient followed treatment plan
+195,78,2026-07-05,1,Patient due for visit again in 2 weeks
+196,78,2026-11-13,1,Patient followed treatment plan
+197,79,2026-01-05,1,Patient due for visit again in 2 weeks
+198,79,2026-10-11,0,Patient due for visit again in 2 weeks
+199,80,2026-11-18,0,Patient tolerated treatment well and will follow up in next visit
+200,80,2026-01-26,0,Patient says that they likely will be unable to make it to next visit
+201,80,2026-11-03,0,Patient due for visit again in 2 weeks
+202,80,2026-06-04,1,Patient tolerated treatment well and will follow up in next visit
