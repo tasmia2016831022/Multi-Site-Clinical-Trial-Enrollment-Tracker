@@ -25,3 +25,6 @@
 /vendors/*
 get_files.py
 .vscode
+.DS_Store
+.Rhistory
+
