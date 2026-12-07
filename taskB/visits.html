@@ -12,8 +12,8 @@
     <a class="brand" href="index.html">Trial Enrollment Tracker</a>
     <div class="who">
       <span class="role role-coordinator">COORDINATOR</span>
-      <span class="name">Ines Petrova</span>
-      <span class="site">Montreal Clinical Research Centre</span>
+      <span class="name">Sean Murray</span>
+      <span class="site">Duke University Hospital</span>
       <a class="switch" href="index.html">Switch role</a>
     </div>
   </div>
@@ -22,6 +22,7 @@
   <div class="wrap">
       <a href="search.html">Find a trial</a>
       <a href="my-enrollments.html">My enrollments</a>
+      <a href="request.html">Request a trial</a>
       <a href="enrollments.html">Enrollments</a>
       <a href="visits.html" class="on">Visits</a>
       <a href="report.html">Report</a>
@@ -30,12 +31,11 @@
 </nav>
 
 <main class="wrap">
-<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed sample data. The working version with live data is Task D.</div>
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
 <h1>Visits</h1>
-<p class="lede">Protocol visits for active enrollments at Montreal Clinical
-Research Centre. A visit with an attendance result recorded is part of the
-trial record and can no longer be deleted; only a future visit can be
-cancelled.</p>
+<p class="lede">Protocol visits for enrollments at Duke University Hospital. A
+visit with an attendance result recorded is part of the trial record and can no
+longer be deleted; only a visit with no result yet can be cancelled.</p>
 
 <div class="panel">
   <h2>Schedule a visit</h2>
@@ -43,8 +43,8 @@ cancelled.</p>
     <div class="field wide">
       <label for="enr">Enrollment</label>
       <select name="enrollment" id="enr" required>
-        <option>#49 — Victor Amin — Digital CBT for Major Depression</option>
-        <option>#14 — Hugo Volkov — Digital CBT for Major Depression</option>
+        <option>#4 — Ronald Wise — Optimizing Recovery in Trauma Patients</option>
+        <option>#41 — Kirk Griffin — Optimizing Recovery in Trauma Patients</option>
       </select>
     </div>
     <div class="field">
@@ -57,24 +57,26 @@ cancelled.</p>
     </div>
     <button class="btn" type="submit">Schedule</button>
   </form>
-  <div class="hint">One enrollment may have only one visit per day; the database
-    enforces that with a UNIQUE constraint.</div>
+  <div class="hint">Task A specifies one visit per enrollment per day, which is
+    the candidate key (enrollment_id, scheduled_date). Task D re-checks that
+    before inserting.</div>
 </div>
 
 <div class="panel">
-  <h2>Record visit #187</h2>
+  <h2>Record visit #96</h2>
   <form class="filters" action="visits.html" method="post">
     <div class="field">
       <label>Attendance</label>
       <div class="radios">
-        <label><input type="radio" name="attended" value="" checked> Not yet</label>
+        <label><input type="radio" name="attended" value=""> Not yet</label>
         <label><input type="radio" name="attended" value="1"> Attended</label>
-        <label><input type="radio" name="attended" value="0"> Missed</label>
+        <label><input type="radio" name="attended" value="0" checked> Missed</label>
       </div>
     </div>
     <div class="field wide">
       <label for="rnotes">Notes</label>
-      <input type="text" name="notes" id="rnotes">
+      <input type="text" name="notes" id="rnotes"
+             value="Patient recounted missing one of treatments between previous and current visit">
     </div>
     <button class="btn" type="submit">Save</button>
     <a class="btn ghost" href="visits.html">Cancel</a>
@@ -92,30 +94,30 @@ cancelled.</p>
   </form>
 </div>
 
-<p class="count"><strong>4</strong> visits.</p>
+<p class="count"><strong>5</strong> visits.</p>
 <div class="tablewrap">
   <table>
     <thead><tr>
-      <th class="num">#</th><th>Date</th><th>Participant</th><th>Trial</th>
-      <th>Attended</th><th>Notes</th><th>Actions</th>
+      <th class="num">#</th><th>Date</th><th class="num">Enrollment</th>
+      <th>Participant</th><th>Attended</th><th>Notes</th><th>Actions</th>
     </tr></thead>
     <tbody>
-      <tr><td class="num">187</td><td>2026-12-19</td><td>Victor Amin</td>
-          <td>Digital CBT for Major Depression</td>
-          <td><span class="null">scheduled</span></td><td><span class="null">—</span></td>
-          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a>
-              <button class="btn danger small" type="button">Cancel</button></div></td></tr>
-      <tr><td class="num">164</td><td>2026-11-21</td><td>Victor Amin</td>
-          <td>Digital CBT for Major Depression</td>
-          <td>Yes</td><td>Questionnaire completed</td>
+      <tr><td class="num">96</td><td>2026-10-13</td><td class="num">41</td>
+          <td>Kirk Griffin</td><td>No</td>
+          <td>Patient recounted missing one of treatments between previous and current visit</td>
           <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
-      <tr><td class="num">158</td><td>2026-10-24</td><td>Hugo Volkov</td>
-          <td>Digital CBT for Major Depression</td>
-          <td>No</td><td>Rescheduled at participant request</td>
+      <tr><td class="num">98</td><td>2026-04-12</td><td class="num">41</td>
+          <td>Kirk Griffin</td><td>No</td>
+          <td>Patient tolerated treatment well and will follow up in next visit</td>
           <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
-      <tr><td class="num">151</td><td>2026-09-26</td><td>Victor Amin</td>
-          <td>Digital CBT for Major Depression</td>
-          <td>Yes</td><td>Bloods drawn and sent</td>
+      <tr><td class="num">8</td><td>2026-03-23</td><td class="num">4</td>
+          <td>Ronald Wise</td><td>Yes</td><td>Patient followed treatment plan</td>
+          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
+      <tr><td class="num">97</td><td>2026-02-03</td><td class="num">41</td>
+          <td>Kirk Griffin</td><td>Yes</td><td>Patient followed treatment plan</td>
+          <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
+      <tr><td class="num">9</td><td>2026-01-19</td><td class="num">4</td>
+          <td>Ronald Wise</td><td>Yes</td><td>Patient followed treatment plan</td>
           <td><div class="actions"><a class="btn ghost small" href="visits.html">Record</a></div></td></tr>
     </tbody>
   </table>
@@ -123,8 +125,8 @@ cancelled.</p>
 </main>
 <footer class="foot">
   <div class="wrap">
-    <span>CSC/DSC 261/461 &middot; Project Milestone 3 &middot; Task B prototype</span>
-    <span>Multi-Site Clinical Trial Enrollment Tracker &middot; all data is synthetic</span>
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
   </div>
 </footer>
 </body>

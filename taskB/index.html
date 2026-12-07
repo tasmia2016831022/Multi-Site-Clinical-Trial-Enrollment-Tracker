@@ -17,7 +17,7 @@
 </header>
 
 <main class="wrap">
-<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed sample data. The working version with live data is Task D.</div>
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
 <h1>Choose a role</h1>
 <p class="lede">Pick a role and a demo account to enter the application. In the
 Task D version this selection is held in the session and every page re-checks
@@ -30,14 +30,14 @@ it on the server, so the interface and the permissions can never disagree.</p>
       <ul>
         <li>Search recruiting trials by condition, phase and state</li>
         <li>See only their own enrollments and visit schedule</li>
-        <li>Cannot see any other participant</li>
+        <li>Submit and cancel their own screening requests</li>
       </ul>
       <div class="field">
         <label for="acct-participant">Demo account</label>
         <select name="account" id="acct-participant">
-          <option>Aisha Mbeki</option>
-          <option>Hugo Volkov</option>
-          <option>Marta Lindgren</option>
+          <option>Kelly Bishop MD</option>
+          <option>Sydney Collins</option>
+          <option>Trevor Peterson</option>
         </select>
       </div>
       <button class="btn" type="submit">Continue as PARTICIPANT</button>
@@ -53,8 +53,9 @@ it on the server, so the interface and the permissions can never disagree.</p>
       <div class="field">
         <label for="acct-coordinator">Demo account</label>
         <select name="account" id="acct-coordinator">
-          <option>Ines Petrova — Montreal Clinical Research Centre</option>
-          <option>Chiara Castellanos — Columbus Neurosciences Center</option>
+          <option>Sean Murray — Duke University Hospital</option>
+          <option>Kimberly Adkins — NYU Langone Health</option>
+          <option>Heather Chavez — Cincinnati Children’s Hospital Medical Center</option>
         </select>
       </div>
       <button class="btn" type="submit">Continue as COORDINATOR</button>
@@ -70,8 +71,8 @@ it on the server, so the interface and the permissions can never disagree.</p>
       <div class="field">
         <label for="acct-pi">Demo account</label>
         <select name="account" id="acct-pi">
-          <option>Priya Pappas — Hartford Metabolic Institute</option>
-          <option>Hana Haddad — Columbus Neurosciences Center</option>
+          <option>Kayla Rodriguez — Duke University Hospital</option>
+          <option>Mark Oliver — Children’s Hospital Los Angeles</option>
         </select>
       </div>
       <button class="btn" type="submit">Continue as PI</button>
@@ -87,8 +88,8 @@ it on the server, so the interface and the permissions can never disagree.</p>
       <div class="field">
         <label for="acct-admin">Demo account</label>
         <select name="account" id="acct-admin">
-          <option>Amara Lindqvist</option>
-          <option>Luis Herrera</option>
+          <option>Kara Davis</option>
+          <option>Anthony Frye</option>
         </select>
       </div>
       <button class="btn" type="submit">Continue as ADMIN</button>
@@ -100,16 +101,16 @@ it on the server, so the interface and the permissions can never disagree.</p>
   <p class="lede">A clinical trial runs at many hospitals at once, and each
   site keeps its own record of who has been screened, who has consented, who
   has completed which visit and who has withdrawn. This application keeps that
-  in one place: trial and site reference data imported from the
-  ClinicalTrials.gov registry, with enrollment and visit tracking on top, and
-  access scoped so that a coordinator sees their own site while an investigator
-  sees all of them.</p>
+  in one place: trial, site, sponsor and condition reference data drawn from
+  the public NIH clinical trial registry, with enrollment and visit tracking on
+  top, and access scoped so that a coordinator sees their own site while an
+  investigator sees all of them.</p>
 </div>
 </main>
 <footer class="foot">
   <div class="wrap">
-    <span>CSC/DSC 261/461 &middot; Project Milestone 3 &middot; Task B prototype</span>
-    <span>Multi-Site Clinical Trial Enrollment Tracker &middot; all data is synthetic</span>
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
   </div>
 </footer>
 </body>

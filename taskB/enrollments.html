@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrollments — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-coordinator">COORDINATOR</span>
+      <span class="name">Sean Murray</span>
+      <span class="site">Duke University Hospital</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="request.html">Request a trial</a>
+      <a href="enrollments.html" class="on">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
+<h1>Enrollments</h1>
+<p class="lede">Scoped to <strong>Duke University Hospital</strong>. In Task D
+every query on this page carries the signed-in coordinator&rsquo;s site_id in its
+WHERE clause, so records from other sites are not reachable even by editing the
+address bar.</p>
+
+<div class="panel">
+  <form class="filters" action="enrollments.html" method="get">
+    <div class="field">
+      <label for="fstatus">Status</label>
+      <select name="status" id="fstatus">
+        <option value="">Any status</option>
+        <option selected>SCREENING</option><option>ENROLLED</option>
+        <option>COMPLETED</option><option>WITHDRAWN</option>
+      </select>
+    </div>
+    <div class="field wide">
+      <label for="fname">Participant name contains</label>
+      <input type="text" name="name" id="fname">
+    </div>
+    <button class="btn" type="submit">Filter</button>
+    <a class="btn ghost" href="enrollments.html">Clear</a>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>Add an enrollment</h2>
+  <form class="filters" action="enrollments.html" method="post">
+    <div class="field wide">
+      <label for="participant">Participant</label>
+      <select name="participant" id="participant" required>
+        <option>Michael Hudson (b. 1982-08-21)</option>
+        <option>Belinda Miller (b. 1969-06-19)</option>
+        <option>Alfred Galvan (b. 2001-05-16)</option>
+      </select>
+    </div>
+    <div class="field wide">
+      <label for="trial">Trial recruiting at your site</label>
+      <select name="trial" id="trial" required>
+        <option>NCT06521086 — Optimizing Recovery in Trauma Patients by Integrating Enhanced Nutrition Delivery</option>
+      </select>
+      <div class="hint">Only trials whose STUDY_SITE row for this site has
+        site_status = RECRUITING are listed, so an enrollment can never point at
+        a site that does not host the trial.</div>
+    </div>
+    <button class="btn" type="submit">Create at SCREENING</button>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>Edit enrollment #4</h2>
+  <p class="lede">Ronald Wise &middot; Optimizing Recovery in Trauma Patients
+  by Integrating Enhanced Nutrition Delivery</p>
+  <form class="filters" action="enrollments.html" method="post">
+    <div class="field">
+      <label for="estatus">Status</label>
+      <select name="status" id="estatus">
+        <option selected>SCREENING</option><option>ENROLLED</option>
+        <option>COMPLETED</option><option>WITHDRAWN</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="edate">Enrolled date</label>
+      <input type="date" name="enrolled_date" id="edate" value="2023-08-16">
+    </div>
+    <div class="field wide">
+      <label for="ereason">Withdrawal reason</label>
+      <input type="text" name="reason" id="ereason"
+             placeholder="required only when withdrawing">
+      <div class="hint">The CHECK constraint only_withdrawal allows a reason
+        only when the status is WITHDRAWN.</div>
+    </div>
+    <button class="btn" type="submit">Save</button>
+    <a class="btn ghost" href="enrollments.html">Cancel</a>
+  </form>
+</div>
+
+<p class="count"><strong>2</strong> enrollments.</p>
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th class="num">#</th><th>Participant</th><th>Born</th><th>Trial</th>
+      <th>Status</th><th>Enrolled</th><th class="num">Visits</th><th>Actions</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="num">4</td><td>Ronald Wise</td><td>1999-12-15</td>
+          <td>Optimizing Recovery in Trauma Patients<div class="hint">NCT06521086</div></td>
+          <td><span class="chip screening">SCREENING</span></td>
+          <td>2023-08-16</td><td class="num">2</td>
+          <td><div class="actions">
+            <a class="btn ghost small" href="enrollments.html">Edit</a>
+            <button class="btn danger small" type="button">Delete</button>
+          </div></td></tr>
+      <tr><td class="num">41</td><td>Kirk Griffin</td><td>1993-07-07</td>
+          <td>Optimizing Recovery in Trauma Patients<div class="hint">NCT06521086</div></td>
+          <td><span class="chip screening">SCREENING</span></td>
+          <td>2024-02-07</td><td class="num">3</td>
+          <td><div class="actions">
+            <a class="btn ghost small" href="enrollments.html">Edit</a>
+            <button class="btn danger small" type="button">Delete</button>
+          </div></td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="hint">Only a row still at <strong>SCREENING</strong> offers Delete.
+Anything further along is clinical history and must be withdrawn instead, so
+the record and its reason are kept.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
+  </div>
+</footer>
+</body>
+</html>

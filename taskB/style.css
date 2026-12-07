@@ -130,13 +130,21 @@ td.num, th.num{text-align:right; font-variant-numeric:tabular-nums;}
 td.null{color:var(--ink-faint); font-style:italic;}
 .count{color:var(--ink-soft); font-size:13px; margin:10px 0;}
 
-/* status chips */
-.chip{display:inline-block; padding:1px 8px; border-radius:10px; font-size:11.5px; font-weight:600;}
+/* status chips.  Class names are the status value lower-cased with
+   underscores removed, so ACTIVE_NOT_RECRUITING -> .activenotrecruiting */
+.chip{display:inline-block; padding:1px 8px; border-radius:10px;
+      font-size:11.5px; font-weight:600; letter-spacing:.02em; white-space:nowrap;}
+/* enrollment lifecycle */
 .chip.enrolled{background:#e2f0e4; color:#1f5c2e;}
 .chip.screening{background:#e8eef5; color:#1f4e79;}
 .chip.completed{background:#e9e9ef; color:#43425a;}
 .chip.withdrawn{background:#fcecea; color:#8a3324;}
+/* registry study / site status */
 .chip.recruiting{background:#e2f0e4; color:#1f5c2e;}
+.chip.notyetrecruiting{background:#fdf6e3; color:#6b5713;}
+.chip.activenotrecruiting{background:#e8eef5; color:#1f4e79;}
+.chip.terminated{background:#fcecea; color:#8a3324;}
+.chip.unknown{background:#eceff2; color:#5a636e;}
 
 /* progress meter in the report */
 .meter{display:block; width:140px; height:9px; background:#e8ebee; border-radius:5px; overflow:hidden;}

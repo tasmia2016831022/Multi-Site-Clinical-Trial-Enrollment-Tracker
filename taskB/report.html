@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrollment report — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-pi">PI</span>
+      <span class="name">Kayla Rodriguez</span>
+      <span class="site">Duke University Hospital</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="request.html">Request a trial</a>
+      <a href="enrollments.html">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html" class="on">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
+<h1>Cross-site enrollment report</h1>
+<p class="lede">Enrollment progress for one trial across every site that hosts
+it. Joins five relations — STUDY_SITE, SITE, ENROLLMENT, VISIT and STUDY — and
+groups by site. Sites with no enrollments yet still appear, because the join to
+ENROLLMENT is an outer join.</p>
+
+<div class="panel">
+  <form class="filters" action="report.html" method="get">
+    <div class="field wide">
+      <label for="trial">Trial</label>
+      <select name="trial" id="trial">
+        <option selected>NCT03115086 — The REPLACE Registry for Cholbam&reg; (Cholic Acid)</option>
+        <option>NCT05275673 — A Study of Sapanisertib in Relapsed/Refractory NFE2L2-Mutated Squamous NSCLC</option>
+        <option>NCT07395986 — ZOC2017217 in Subjects With Age-Related Cataract</option>
+      </select>
+    </div>
+    <div class="field"><label for="from">Enrolled from</label>
+      <input type="date" name="from" id="from" value="2017-01-01"></div>
+    <div class="field"><label for="to">to</label>
+      <input type="date" name="to" id="to" value="2026-12-31"></div>
+    <button class="btn" type="submit">Generate</button>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>The REPLACE Registry for Cholbam&reg; (Cholic Acid)</h2>
+  <p class="lede">NCT03115086 &middot; no phase recorded &middot;
+  Mirum Pharmaceuticals, Inc. &middot; status
+  <span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span> &middot;
+  target <strong>55</strong> participants across 24 sites (about 2 each)</p>
+</div>
+
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>Site</th><th>Site status</th>
+      <th class="num">Enrolled</th><th class="num">Completed</th>
+      <th class="num">Screening</th><th class="num">Withdrawn</th>
+      <th class="num">Visits</th><th>Progress to site target</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td>Cincinnati Children&rsquo;s Hospital Medical Center<div class="hint">Cincinnati, OH</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">4</td><td class="num">0</td>
+        <td class="num">0</td><td class="num">0</td><td class="num">4</td>
+        <td><span class="meter"><b style="width:100%;background:#2e6f3e"></b></span>
+            <div class="hint">200% of 2</div></td>
+      </tr>
+      <tr>
+        <td>The Community Health Clinic<div class="hint">Topeka, IN</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">0</td><td class="num">4</td>
+        <td class="num">3</td><td class="num">0</td><td class="num">7</td>
+        <td><span class="meter"><b style="width:100%;background:#2e6f3e"></b></span>
+            <div class="hint">200% of 2</div></td>
+      </tr>
+      <tr>
+        <td>Montefiore Medical Center<div class="hint">New York, NY</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">0</td><td class="num">3</td>
+        <td class="num">0</td><td class="num">0</td><td class="num">3</td>
+        <td><span class="meter"><b style="width:100%;background:#2e6f3e"></b></span>
+            <div class="hint">150% of 2</div></td>
+      </tr>
+      <tr>
+        <td>Washington University at St Louis<div class="hint">St Louis, MO</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">2</td><td class="num">0</td>
+        <td class="num">0</td><td class="num">0</td><td class="num">2</td>
+        <td><span class="meter"><b style="width:100%;"></b></span>
+            <div class="hint">100% of 2</div></td>
+      </tr>
+      <tr>
+        <td>University of Oklahoma<div class="hint">Oklahoma City, OK</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">2</td><td class="num">0</td>
+        <td class="num">0</td><td class="num">4</td><td class="num">6</td>
+        <td><span class="meter"><b style="width:100%;"></b></span>
+            <div class="hint">100% of 2</div></td>
+      </tr>
+      <tr>
+        <td>UC San Francisco<div class="hint">San Francisco, CA</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">0</td><td class="num">2</td>
+        <td class="num">0</td><td class="num">0</td><td class="num">2</td>
+        <td><span class="meter"><b style="width:100%;"></b></span>
+            <div class="hint">100% of 2</div></td>
+      </tr>
+      <tr>
+        <td>Office of Dr. Esperanza Font-Montgomery MD<div class="hint">Columbia, MO</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">1</td><td class="num">0</td>
+        <td class="num">0</td><td class="num">0</td><td class="num">1</td>
+        <td><span class="meter"><b style="width:50%;"></b></span>
+            <div class="hint">50% of 2</div></td>
+      </tr>
+      <tr>
+        <td>Mayo Clinic<div class="hint">Rochester, MN</div></td>
+        <td><span class="chip activenotrecruiting">ACTIVE_NOT_RECRUITING</span></td>
+        <td class="num">0</td><td class="num">0</td>
+        <td class="num">2</td><td class="num">0</td><td class="num">2</td>
+        <td><span class="meter"><b style="width:0%;"></b></span>
+            <div class="hint">0% of 2</div></td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr style="border-top:2px solid #c9d2db;font-weight:700;background:#f7f9fb">
+        <td>All 24 sites</td><td></td>
+        <td class="num">9</td><td class="num">10</td><td class="num">14</td>
+        <td class="num">10</td><td class="num">43</td>
+        <td><span class="meter"><b style="width:35%"></b></span>
+            <div class="hint">35% of 55</div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="hint">Showing the 8 sites with activity; the remaining 16 have no
+enrollments recorded yet and appear with zeros in the full report.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
+  </div>
+</footer>
+</body>
+</html>

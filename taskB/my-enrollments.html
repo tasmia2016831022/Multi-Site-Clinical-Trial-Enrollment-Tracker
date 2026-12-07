@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My enrollments — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-participant">PARTICIPANT</span>
+      <span class="name">Kelly Bishop MD</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html" class="on">My enrollments</a>
+      <a href="request.html">Request a trial</a>
+      <a href="enrollments.html">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
+<h1>My enrollments</h1>
+<p class="lede">Everything recorded about your participation. Only you and the
+coordinators at your enrolling site can see these rows.</p>
+
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>Trial</th><th>Registry ID</th><th>Phase</th><th>Status</th>
+      <th>Enrolled</th><th>Site</th><th class="num">Visits</th><th>Site contact</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>Safety and Efficacy of Secukinumab in Mild Psoriasis</td>
+          <td>NCT03131570</td><td>PHASE2</td>
+          <td><span class="chip enrolled">ENROLLED</span></td>
+          <td>2024-08-12</td>
+          <td>The Rockefeller Univesity<div class="hint">New York, NY</div></td>
+          <td class="num">3</td><td>99@gmail.com</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Visit history</h2>
+<div class="tablewrap">
+  <table>
+    <thead><tr><th>Date</th><th>Trial</th><th>Attended</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>2026-11-06</td><td>Secukinumab in Mild Psoriasis</td><td>Yes</td>
+          <td>Patient recounted missing one of treatments between previous and current visit</td></tr>
+      <tr><td>2026-07-04</td><td>Secukinumab in Mild Psoriasis</td><td>Yes</td>
+          <td>Patient shows slightly elevated vitals (HR BP) and claims it might be due to work-related stress</td></tr>
+      <tr><td>2026-05-12</td><td>Secukinumab in Mild Psoriasis</td><td>Yes</td>
+          <td>Patient recounted missing one of treatments between previous and current visit</td></tr>
+    </tbody>
+  </table>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
+  </div>
+</footer>
+</body>
+</html>

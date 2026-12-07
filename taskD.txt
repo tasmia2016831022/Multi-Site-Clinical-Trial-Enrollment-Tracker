@@ -1,0 +1,254 @@
+CSC/DSC 261/461 - Project Milestone 3, Task D
+Multi-Site Clinical Trial Enrollment Tracker
+=========================================================================
+
+1. TEAM MEMBERS
+-------------------------------------------------------------------------
+   Team 11
+
+   Tasmia Alamgir      NetID: [ netid ]
+   Mateo Goldman       NetID: [ netid ]
+   Gabrielle Nemer     NetID: [ netid ]
+
+   >> Fill in the three NetIDs before submitting. <<
+
+
+2. URL OF THE DEPLOYED APPLICATION
+-------------------------------------------------------------------------
+   http://betaweb.csug.rochester.edu/~[ netid ]/taskD/index.php
+
+   >> REPLACE [ netid ] with the account the application is deployed under,
+      and confirm the link loads before submitting. <<
+
+   To deploy on betaweb:
+     1. Copy the taskD/ directory into ~/public_html/ on betaweb.
+     2. Build the database with taskC/create.sql and taskC/load.sql, run
+        from inside taskC/ against the database the CS account was given
+        (see taskC/readme.txt). Neither script issues CREATE DATABASE.
+     3. Edit taskD/config.php and set DB_NAME, DB_USER and DB_PASS. DB_NAME
+        must be the same database the two Task C scripts were run against.
+        The submitted copy carries the placeholder YOUR_PASSWORD_HERE in
+        place of the real password.
+     4. Load the URL above and confirm the role picker appears.
+
+   Running it locally instead:
+       cd taskD
+       TRIAL_DB_PASS=<password> php -S localhost:8000
+       then open http://localhost:8000/index.php
+   config.php reads TRIAL_DB_PASS from the environment when it is set, so
+   the real password never has to be written into a submitted file.
+
+
+3. HOW A GRADER REACHES EACH ROLE
+-------------------------------------------------------------------------
+   No username or password is needed. The landing page (index.php) shows a
+   card for each of the four roles with a drop-down of demo accounts. Pick
+   an account and press "Continue as <ROLE>". The chosen user is held in
+   the PHP session; "Switch role" in the top right returns to the picker.
+
+   Accounts that show the most, given the data in Task C:
+
+   PARTICIPANT   Patricia Simpson (user_id 229) - has an enrollment and a
+                 visit history to look at. Any participant can use
+                 "Request a trial".
+   COORDINATOR   Patrick Gardner (user_id 1, Children's Hospital Los
+                 Angeles). Pick this one, or Catherine Richards (94),
+                 Sean Murray (97) or Christina Dunn (98): those four are
+                 the coordinators at the only sites currently RECRUITING,
+                 so the "Add an enrollment" form has something to offer.
+                 Any other coordinator sees an explanation instead of an
+                 empty form.
+   PI            Mark Oliver (user_id 116), or any PI account.
+   ADMIN         Kara Davis (user_id 139), or any ADMIN account.
+
+   What each role is for:
+
+   PARTICIPANT
+       Can:    search trials; see their own enrollments and visit history;
+               submit a screening request for a trial; cancel a request that
+               is still pending; update their own contact number.
+       Cannot: see any other participant, or reach the staff pages. Those
+               return HTTP 403 even if the URL is typed directly.
+       Check:  "My enrollments" shows only that person's rows.
+               "Request a trial" is this role's insert, update and delete.
+               participant_id is taken from the session, never from the form,
+               so posting another participant's enrollment_id to the cancel
+               action matches no row and changes nothing.
+
+   COORDINATOR
+       Each coordinator is tied to one site, named in the top bar.
+       Can:    everything at their own site - add, edit and withdraw
+               enrollments; schedule, record and cancel visits.
+       Cannot: see or change anything at another site.
+       Check:  the Enrollments page states the site it is scoped to, and
+               its row count is smaller than the total in the database.
+               Editing enrollment_id of a row at another site reports
+               "Nothing was changed" and leaves the row untouched, because
+               the site is bound into the WHERE clause of the UPDATE.
+
+   PI (principal investigator)
+       Can:    read across every site, and open the cross-site enrollment
+               report; update enrollment status.
+       Cannot: delete anything, or manage visits.
+       Check:  Report -> pick a trial -> Generate.
+
+   ADMIN
+       Can:    everything, including Browse tables.
+       Use this role to view the contents of all ten relations, which is
+       the requirement in section 5.1 of the handout. The landing page
+       lists every relation with its row count; each link opens that
+       relation as an HTML table.
+
+
+4. WHERE EACH REQUIRED FEATURE IS
+-------------------------------------------------------------------------
+   View every relation      index.php (as ADMIN) -> Browse the database
+                            browse.php?t=<relation>, all ten relations.
+
+   Search with criteria     search_trials.php
+                            Filters: condition, site state, phase, trial
+                            status, site status, and words in the title.
+                            Returns matching trials only, never the whole
+                            table.
+
+   Multi-table join         search_trials.php joins six relations: STUDY,
+                            SPONSOR, STUDY_CONDITION, CONDITION, STUDY_SITE
+                            and SITE, grouped by trial.
+                            report.php joins five - STUDY_SITE, SITE,
+                            ENROLLMENT, VISIT and STUDY - with an outer join
+                            so that sites with no enrollments still appear,
+                            and aggregates by site.
+
+   Insert                   enrollments.php   "Add an enrollment"   (staff)
+                            visits.php        "Schedule a visit"    (staff)
+                            request_trial.php "Submit request"      (participant)
+
+   Update                   enrollments.php   "Edit" on any row     (staff)
+                            visits.php        "Record" on any row   (staff)
+                            request_trial.php contact details       (participant)
+
+   Delete                   enrollments.php   "Delete" on a SCREENING row
+                            visits.php        "Cancel" on a visit with no
+                                              attendance recorded yet
+                            request_trial.php "Cancel request" on the
+                                              participant's own pending request
+
+   Milestone 1 operations   4.1 Search for trials          -> search_trials.php
+                            4.2 Submit a screening request -> request_trial.php
+                            4.3 Process the screening queue-> enrollments.php
+                                                              (filter Status =
+                                                               SCREENING, Edit)
+                            4.4 Record a study visit       -> visits.php
+                            4.5 Cross-site enrollment report-> report.php
+
+   Role-based behaviour     auth.php holds the capability matrix. Every page
+                            calls require_can(...) before it does anything,
+                            and the navigation is generated from the same
+                            matrix, so a hidden link and a blocked page can
+                            never disagree.
+
+
+5. NOTES ON THE IMPLEMENTATION
+-------------------------------------------------------------------------
+   Relation names and the reserved word
+       Table names are written exactly as Task C creates them, in upper
+       case with underscores: SPONSOR, SITE, CONDITION, STUDY, STUDY_SITE,
+       STUDY_CONDITION, APP_USER, PARTICIPANT, ENROLLMENT, VISIT. CONDITION
+       is a reserved word in MySQL, so every reference to it is back-quoted
+       as `CONDITION`, in the application exactly as in create.sql.
+
+   Registry vocabularies
+       Statuses and phases are stored as the ClinicalTrials.gov registry
+       publishes them - RECRUITING, ACTIVE_NOT_RECRUITING, NOT_YET_RECRUITING,
+       COMPLETED, TERMINATED, UNKNOWN, and EARLY_PHASE1, PHASE1 .. PHASE4,
+       PHASE1|PHASE2, NA. Those literals are what the application compares
+       against and what the form values carry. The phase, trial-status and
+       site-status menus on search_trials.php are read from the data with
+       SELECT DISTINCT rather than listed in the code, so the menus cannot
+       drift away from the vocabulary in the database. db.php holds three
+       small helpers (chip_class, status_label, phase_label) that render
+       those values for a reader without changing them.
+
+   site_contact_email comes from STUDY_SITE, not SITE
+       The contact address is the coordinator for one study at one site, so
+       my_enrollments.php and search_trials.php reach it through the
+       (nct_id, site_id) pair. This is the dependency Task A examines when
+       it checks STUDY_SITE against BCNF: site_id -> site_contact_email does
+       not hold, which is why the attribute stays on the relationship.
+
+   Prepared statements
+       Every statement that embeds a user-supplied value is prepared and
+       the values are bound (db.php: q(), q1(), exec_write()). PDO is
+       configured with ATTR_EMULATE_PREPARES = false, so the values are
+       sent to the server separately rather than being interpolated into
+       the SQL string by the driver.
+
+       A table name cannot be a bound parameter, so browse.php validates
+       the name from the query string against the fixed whitelist in
+       db.php::browsable_tables() and uses the literal from that list. A
+       request such as browse.php?t=STUDY;DROP+TABLE+VISIT-- falls back to
+       the default relation and changes nothing.
+
+   Feedback and error handling
+       Successful writes report what changed; failures report why in plain
+       language. Raw database messages are never shown: PDOException is
+       caught, the detail goes to the server error log, and
+       db.php::friendly_db_error() turns the SQLSTATE code into a sentence.
+       Duplicate keys, foreign key violations and CHECK failures each have
+       their own message. The two UNIQUE constraints in Task C both reach
+       that path: ENROLLMENT(participant_id, nct_id) and
+       VISIT(enrollment_id, scheduled_date).
+
+   Two rules the schema cannot express are enforced in the application
+       - An enrollment's site must be a site that hosts the trial. The
+         insert form only offers pairings that exist in STUDY_SITE, and the
+         pairing is re-checked server-side before the INSERT runs.
+       - Only a SCREENING enrollment may be deleted outright, and only a
+         visit with no attendance recorded may be cancelled. Anything
+         further along is clinical history and must be withdrawn instead,
+         which is the soft-deletion rule from Milestone 2.
+
+   Database credentials
+       All in config.php, and nowhere else. The submitted copy has the
+       password replaced by the placeholder YOUR_PASSWORD_HERE.
+
+
+6. THINGS TO KNOW ABOUT THE DATA WHILE MARKING
+-------------------------------------------------------------------------
+   These are properties of the Task C dataset, not faults in the
+   application, and they decide what a grader sees on first click.
+
+   Only 4 of the 117 STUDY_SITE rows are RECRUITING, at Children's Hospital
+   Los Angeles, Duke University Hospital, Medical University of South
+   Carolina and the University of Texas Medical Branch. Since enrolment is
+   only offered where the trial and the site are both RECRUITING, the
+   "Add an enrollment" form is populated for coordinators 1, 94, 97 and 98
+   and explains itself for the rest. On search_trials.php, setting Site
+   status to "Any site status" widens the search to all 23 trials.
+
+   Every VISIT row already has an attendance result recorded, so the
+   "Cancel" button does not appear on any of the 202 rows that shipped.
+   To see it, schedule a visit first: it is created with attended NULL, and
+   the Cancel button appears on that row until a result is recorded.
+
+   Three STUDY rows hold phase as the empty string rather than NULL,
+   because load.sql applies NULLIF to three columns only. The application
+   treats '' and NULL alike, so nothing misbehaves. The tidier fix belongs
+   in Task C: add phase to the SET list of the STUDY load, i.e. read it
+   into @phase and SET phase = NULLIF(@phase, '').
+
+
+7. CONTRIBUTIONS
+-------------------------------------------------------------------------
+   Mateo Goldman      -  Task A: BCNF analysis of all ten relations,
+                         functional dependencies, decomposition write-up.
+   Gabrielle Nemer    -  Task A: BCNF analysis and report; Task C: data
+                         collection and generation, create.sql, load.sql,
+                         the ten CSV files and readme.txt.
+   Tasmia Alamgir     -  Task B: HTML prototype of all eight screens and
+                         the shared stylesheet; Task D: the PHP application
+                         - schema wiring, role and site scoping, search,
+                         report, and the three CRUD surfaces.
+
+   >> Check this against the contribution table in the Milestone 2 report
+      and adjust if the split changed. <<

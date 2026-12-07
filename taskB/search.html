@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a trial — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-participant">PARTICIPANT</span>
+      <span class="name">Kelly Bishop MD</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html" class="on">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="request.html">Request a trial</a>
+      <a href="enrollments.html">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
+<h1>Find a trial</h1>
+<p class="lede">Searches across six related tables at once: a trial matches
+only if it targets the chosen condition <em>and</em> has a site currently
+recruiting in the chosen state. Leave a filter blank to ignore it. The site
+contact shown is the address recorded against that study at that site, which
+is an attribute of the STUDY_SITE pairing rather than of the site itself.</p>
+
+<div class="panel">
+  <form class="filters" action="search.html" method="get">
+    <div class="field wide">
+      <label for="condition">Condition</label>
+      <select name="condition" id="condition">
+        <option value="" selected>Any condition</option>
+        <option>Asthma</option>
+        <option>Critical Illness Recovery</option>
+        <option>Delayed Sleep Phase</option>
+        <option>Depression in Adolescence</option>
+        <option>HIV-1-infection</option>
+        <option>Trauma</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="state">Site state</label>
+      <select name="state" id="state">
+        <option value="" selected>Anywhere</option>
+        <option>CA</option><option>NC</option>
+        <option>SC</option><option>TX</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>Phase <span class="hint">(tick any)</span></label>
+      <div class="radios">
+        <label><input type="checkbox" name="phase" value="EARLY_PHASE1"> EARLY_PHASE1</label>
+        <label><input type="checkbox" name="phase" value="PHASE1"> PHASE1</label>
+        <label><input type="checkbox" name="phase" value="PHASE2" checked> PHASE2</label>
+        <label><input type="checkbox" name="phase" value="PHASE4"> PHASE4</label>
+        <label><input type="checkbox" name="phase" value="NA" checked> NA</label>
+      </div>
+    </div>
+    <div class="field">
+      <label for="status">Trial status</label>
+      <select name="status" id="status">
+        <option value="RECRUITING" selected>RECRUITING</option>
+        <option value="NOT_YET_RECRUITING">NOT_YET_RECRUITING</option>
+        <option value="ACTIVE_NOT_RECRUITING">ACTIVE_NOT_RECRUITING</option>
+        <option value="COMPLETED">COMPLETED</option>
+        <option value="TERMINATED">TERMINATED</option>
+        <option value="UNKNOWN">UNKNOWN</option>
+        <option value="">Any status</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>Site status <span class="hint">(STUDY_SITE.site_status)</span></label>
+      <div class="radios">
+        <label><input type="radio" name="site_status" value="RECRUITING" checked> RECRUITING only</label>
+        <label><input type="radio" name="site_status" value=""> Any status</label>
+      </div>
+    </div>
+    <div class="field wide">
+      <label for="keyword">Words in the title</label>
+      <input type="text" name="keyword" id="keyword" placeholder="e.g. recovery">
+    </div>
+    <button class="btn" type="submit">Search</button>
+    <a class="btn ghost" href="search.html">Reset</a>
+  </form>
+</div>
+
+<p class="count"><strong>4</strong> trials matched.</p>
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>Registry ID</th><th>Title</th><th>Phase</th><th>Sponsor</th>
+      <th class="num">Target</th><th>Example location</th><th>Site contact</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>NCT06139861</td><td>Better Sleep Study</td>
+          <td>NA</td><td>Children&rsquo;s Hospital Los Angeles</td>
+          <td class="num">200</td>
+          <td>Children&rsquo;s Hospital Los Angeles<div class="hint">Los Angeles, CA</div></td>
+          <td>1@gmail.com</td></tr>
+      <tr><td>NCT07390786</td>
+          <td>Behavioral Health Collaborative Care Model in Post-ICU Clinic Family Pilot</td>
+          <td>NA</td><td>Medical University of South Carolina</td>
+          <td class="num">150</td>
+          <td>Medical University of South Carolina<div class="hint">Charleston, SC</div></td>
+          <td>94@gmail.com</td></tr>
+      <tr><td>NCT05331170</td><td>Viral Mucosal Reprogramming</td>
+          <td>PHASE2</td><td>The University of Texas Medical Branch, Galveston</td>
+          <td class="num">75</td>
+          <td>University of Texas Medical Branch<div class="hint">Galveston, TX</div></td>
+          <td>98@gmail.com</td></tr>
+      <tr><td>NCT06521086</td>
+          <td>Optimizing Recovery in Trauma Patients by Integrating Enhanced Nutrition Delivery</td>
+          <td>NA</td><td>Duke University</td>
+          <td class="num">60</td>
+          <td>Duke University Hospital<div class="hint">Durham, NC</div></td>
+          <td>97@gmail.com</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="hint">Only four STUDY_SITE rows currently carry site_status =
+RECRUITING, so this is the complete recruiting list in the loaded data.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
+  </div>
+</footer>
+</body>
+</html>

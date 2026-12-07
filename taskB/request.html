@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a trial — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-participant">PARTICIPANT</span>
+      <span class="name">Kelly Bishop MD</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="request.html" class="on">Request a trial</a>
+      <a href="enrollments.html">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
+<h1>Request a trial</h1>
+<p class="lede">Submit a screening request for a trial you found through
+<a href="search.html">Find a trial</a>. A coordinator at the site you choose
+reviews it and decides whether you are eligible. Until they do, the request is
+yours to cancel. This is operation 4.2 from the Milestone 1 proposal, and the
+Create, Update and Delete cells of the Participant row of the Milestone 1 CRUD
+matrix.</p>
+
+<div class="panel">
+  <h2>Submit a screening request</h2>
+  <form class="filters" action="request.html" method="post">
+    <div class="field wide">
+      <label for="trial">Trial and site</label>
+      <select name="study_site" id="trial" required>
+        <option>Better Sleep Study — Children&rsquo;s Hospital Los Angeles, Los Angeles, CA</option>
+        <option>Behavioral Health Collaborative Care Model in Post-ICU Clinic Family Pilot — Medical University of South Carolina, Charleston, SC</option>
+        <option>Viral Mucosal Reprogramming — University of Texas Medical Branch, Galveston, TX</option>
+        <option>Optimizing Recovery in Trauma Patients — Duke University Hospital, Durham, NC</option>
+      </select>
+      <div class="hint">Only STUDY_SITE pairings whose site_status is
+        RECRUITING are listed, and only trials you are not already enrolled in.</div>
+    </div>
+    <button class="btn" type="submit">Submit request</button>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>Your pending requests</h2>
+  <p class="lede">You have no requests awaiting review.</p>
+  <p class="hint">Once a coordinator accepts a request it becomes an enrollment
+    and can no longer be cancelled here; it has to be withdrawn instead, so the
+    record and its reason are kept.</p>
+</div>
+
+<div class="panel">
+  <h2>Your contact details</h2>
+  <p class="lede">The number a coordinator uses to reach you about screening
+  and visits.</p>
+  <form class="filters" action="request.html" method="post">
+    <div class="field">
+      <label for="phone">Telephone</label>
+      <input type="text" name="phone" id="phone" value="659-051-5186">
+    </div>
+    <div class="field">
+      <label>Preferred contact</label>
+      <div class="radios">
+        <label><input type="radio" name="pref" value="phone" checked> Telephone</label>
+        <label><input type="radio" name="pref" value="email"> Email</label>
+      </div>
+    </div>
+    <button class="btn" type="submit">Save</button>
+  </form>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
+  </div>
+</footer>
+</body>
+</html>

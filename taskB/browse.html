@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse tables — Trial Enrollment Tracker (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Trial Enrollment Tracker</a>
+    <div class="who">
+      <span class="role role-admin">ADMIN</span>
+      <span class="name">Kara Davis</span>
+      <a class="switch" href="index.html">Switch role</a>
+    </div>
+  </div>
+</header>
+<nav class="mainnav">
+  <div class="wrap">
+      <a href="search.html">Find a trial</a>
+      <a href="my-enrollments.html">My enrollments</a>
+      <a href="request.html">Request a trial</a>
+      <a href="enrollments.html">Enrollments</a>
+      <a href="visits.html">Visits</a>
+      <a href="report.html">Report</a>
+      <a href="browse.html" class="on">Browse tables</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="notice info"><strong>Prototype.</strong> This is the Task B interface prototype: the layout, navigation and forms are real, and the rows shown are fixed samples taken from the Task C data files. The working version backed by the live database is Task D.</div>
+<h1>Browse the database</h1>
+<p class="lede">Every relation in the schema, shown as a readable HTML table.
+The administrator role is the one that can reach all ten.</p>
+
+<div class="panel">
+  <div class="tablelist">
+    <a href="browse.html">SPONSOR <span>22 rows</span></a>
+    <a href="browse.html">SITE <span>115 rows</span></a>
+    <a href="browse.html">CONDITION <span>49 rows</span></a>
+    <a href="browse.html">STUDY <span>23 rows</span></a>
+    <a href="browse.html">STUDY_SITE <span>117 rows</span></a>
+    <a href="browse.html">STUDY_CONDITION <span>49 rows</span></a>
+    <a href="browse.html">APP_USER <span>241 rows</span></a>
+    <a href="browse.html">PARTICIPANT <span>80 rows</span></a>
+    <a href="browse.html">ENROLLMENT <span>80 rows</span></a>
+    <a href="browse.html">VISIT <span>202 rows</span></a>
+  </div>
+</div>
+
+<div class="panel">
+  <form class="filters" action="browse.html" method="get">
+    <div class="field">
+      <label for="rel">Relation</label>
+      <select name="t" id="rel">
+        <option>SPONSOR</option>
+        <option>SITE</option>
+        <option>CONDITION</option>
+        <option>STUDY</option>
+        <option>STUDY_SITE</option>
+        <option>STUDY_CONDITION</option>
+        <option>APP_USER</option>
+        <option>PARTICIPANT</option>
+        <option selected>ENROLLMENT</option>
+        <option>VISIT</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="lim">Max rows</label>
+      <select name="limit" id="lim">
+        <option>25</option><option selected>100</option>
+        <option>250</option><option>500</option>
+      </select>
+    </div>
+    <button class="btn" type="submit">Show</button>
+  </form>
+</div>
+
+<p class="count">80 rows in ENROLLMENT, showing the first 5.</p>
+<div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>enrollment_id</th><th>participant_id</th><th>nct_id</th><th>site_id</th>
+      <th>status</th><th>enrolled_date</th><th>withdrawal_reason</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="num">1</td><td>NCT03131570</td>
+          <td class="num">99</td><td>ENROLLED</td><td>2024-08-12</td>
+          <td class="null">NULL</td></tr>
+      <tr><td class="num">2</td><td class="num">2</td><td>NCT05046561</td>
+          <td class="num">16</td><td>COMPLETED</td><td>2020-02-02</td>
+          <td class="null">NULL</td></tr>
+      <tr><td class="num">3</td><td class="num">3</td><td>NCT05275673</td>
+          <td class="num">105</td><td>COMPLETED</td><td>2020-01-29</td>
+          <td class="null">NULL</td></tr>
+      <tr><td class="num">4</td><td class="num">4</td><td>NCT06521086</td>
+          <td class="num">97</td><td>SCREENING</td><td>2023-08-16</td>
+          <td class="null">NULL</td></tr>
+      <tr><td class="num">5</td><td class="num">5</td><td>NCT07395986</td>
+          <td class="num">48</td><td>WITHDRAWN</td><td>2022-07-30</td>
+          <td>Got too busy</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="hint">NULLs are shown explicitly rather than as blanks, so the shape
+of the data is visible. In Task D the relation name arriving in the query
+string is checked against a fixed whitelist before it reaches any SQL.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CSC/DSC 261/461 &middot; Team 11 &middot; Milestone 3 &middot; Task B prototype</span>
+    <span>Multi-Site Clinical Trial Enrollment Tracker</span>
+  </div>
+</footer>
+</body>
+</html>
